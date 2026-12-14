@@ -17,7 +17,7 @@ I founded [71.zone](https://71.zone), an online-first software studio & playgrou
 
 ## Tools and workflow
 
-I use **OMP** as my primary agentic coding harness, alongside **Claude Code** and **Codex**. I use these tools for refactors, framework migrations, code-review passes, and test generation.
+I use **OMP** as my primary agentic coding harness, alongside **Claude Code**, **Codex** and **agy-cli**. I use these tools for refactors, framework migrations, code-review passes, and test generation.
 
 ## Open source
 
