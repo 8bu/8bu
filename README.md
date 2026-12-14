@@ -17,7 +17,7 @@ I founded [71.zone](https://71.zone), an online-first software studio & playgrou
 
 ## Tools and workflow
 
-I use **OMP** as my primary agentic coding harness, alongside **Claude Code**, **Codex** and **agy-cli**. I use these tools for refactors, framework migrations, code-review passes, and test generation.
+I work with coding agents every day. OMP is my main harness; I also use Claude Code, Codex and agy-cli. I keep them on refactors, framework migrations, code review and tests, and I check what they produce before it ships. To run several agents at once without losing track, I built [herdr-hive](https://github.com/71zone/herdr-hive).
 
 ## Open source
 
