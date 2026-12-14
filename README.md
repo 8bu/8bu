@@ -15,10 +15,6 @@ I founded [71.zone](https://71.zone), an online-first software studio & playgrou
 - **Infrastructure:** AWS Serverless, Docker, Cloudflare Workers, CI/CD, and pnpm/Turborepo monorepos
 - **Testing:** Jest, Vitest, Cypress, and Playwright
 
-## Currently learning
-
-I’m returning to hands-on Python coding and sharpening my fluency through practical development. I’m also learning Go with Huma v3 and Chi, studying distributed systems, and researching machine learning.
-
 ## Tools and workflow
 
 I use **OMP** as my primary agentic coding harness, alongside **Claude Code** and **Codex**. I use these tools for refactors, framework migrations, code-review passes, and test generation.
@@ -26,3 +22,4 @@ I use **OMP** as my primary agentic coding harness, alongside **Claude Code** an
 ## Open source
 
 - [herdr-hive](https://github.com/71zone/herdr-hive): a CLI that runs a team of coding agents from one chat. You talk to a queen, she gives small cells of work to bees, and each finished cell leaves one checked commit. Built at 71.zone. [Docs](https://71zone.github.io/herdr-hive/).
+- [gidi](https://github.com/8bu/gidi): an on-device classifier for informal Vietnamese money notes ("ăn phở 45k"). It sorts a note into 8 transaction types and finds the counterparty. The model is a tiny INT8 ONNX file that runs in the browser.
