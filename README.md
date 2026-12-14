@@ -6,6 +6,8 @@
 
 [8bu.dev](https://8bu.dev/) · [LinkedIn](https://www.linkedin.com/in/8bu)
 
+I work at [71.zone](https://71.zone), an online-first software studio in Ho Chi Minh City.
+
 ## What I do
 
 - **Frontend:** React (5 years), Vue/Nuxt, TypeScript, Tailwind CSS, and Vite; working knowledge of Next.js
@@ -20,3 +22,7 @@ I’m returning to hands-on Python coding and sharpening my fluency through prac
 ## Tools and workflow
 
 I use **OMP** as my primary agentic coding harness, alongside **Claude Code** and **Codex**. I use these tools for refactors, framework migrations, code-review passes, and test generation.
+
+## Open source
+
+- [herdr-hive](https://github.com/71zone/herdr-hive): a CLI that runs a team of coding agents from one chat. You talk to a queen, she gives small cells of work to bees, and each finished cell leaves one checked commit. Built at 71.zone. [Docs](https://71zone.github.io/herdr-hive/).
