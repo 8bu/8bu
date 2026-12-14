@@ -6,7 +6,7 @@
 
 [8bu.dev](https://8bu.dev/) · [LinkedIn](https://www.linkedin.com/in/8bu)
 
-I work at [71.zone](https://71.zone), an online-first software studio in Ho Chi Minh City.
+I founded [71.zone](https://71.zone), an online-first software studio & playground.
 
 ## What I do
 
